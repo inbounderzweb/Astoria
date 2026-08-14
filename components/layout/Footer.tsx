@@ -1,0 +1,134 @@
+"use client";
+
+import React from "react";
+import { Sparkles, Mail, Phone, MapPin, ArrowUp, Instagram, Facebook, Youtube, Linkedin } from "lucide-react";
+import Image from "next/image";
+
+export default function Footer() {
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  return (
+    <footer className="bg-transparent text-white pt-20 pb-12 relative overflow-hidden border-t border-accent/20">
+
+      {/* Top Gold Ambient Accent Line */}
+      <div className="w-full h-[1px] bg-gradient-to-r from-transparent via-accent to-transparent opacity-60 absolute top-0 left-0" />
+
+      <div className="max-w-7xl mx-auto px-6 sm:px-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
+
+          {/* Brand Col */}
+          <div className="lg:col-span-5 space-y-6">
+
+            <a href="#" className="flex items-center group">
+              <Image
+                src="/logo/logo-og.png"
+                alt="Astoria"
+                width={140}
+                height={48}
+                className="h-10 w-auto object-contain"
+                priority
+              />
+            </a>
+
+
+            <p className="text-muted text-xs sm:text-sm font-light leading-relaxed max-w-sm">
+              Kannur's premier luxury destination for grand weddings, international conventions, corporate summits, and cultural celebrations.
+            </p>
+
+            <div className="flex items-center gap-3 pt-2">
+              {[
+                { icon: Instagram, href: "https://www.instagram.com/astoria_convention_centre?igsh=OHFxejU5Zmllbmlv" },
+                { icon: Facebook, href: "https://www.facebook.com/share/1DeEP9jYjL/" },
+                { icon: Youtube, href: "https://youtube.com/@astoriaconventioncentre?si=E87KNg3pTB-O2MD9" },
+                // { icon: Linkedin, href: "#" },
+              ].map((soc, i) => (
+                <a
+                  key={i}
+                  href={soc.href}
+                  className="w-9 h-9 rounded-full border border-white/10 hover:border-accent/40 bg-white/5 hover:bg-accent text-muted hover:text-black flex items-center justify-center transition-all duration-300"
+                >
+                  <soc.icon className="w-4 h-4" />
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Quick Linkss */}
+          <div className="lg:col-span-3 space-y-4">
+            <div className="text-accent text-xs font-mono uppercase tracking-widest mb-4">
+              Navigation
+            </div>
+            <ul className="space-y-2.5 text-xs text-muted font-light uppercase tracking-wider">
+              {["Overview", "Signature Spaces", "Events", "Why Astoria", "Gallery", "Location", "FAQ"].map((item, i) => (
+                <li key={i}>
+                  <a href={`#${item.toLowerCase().replace(/\s+/g, "-")}`} className="hover:text-accent transition-colors">
+                    {item}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Contact Details */}
+          <div className="lg:col-span-4 space-y-4">
+  <div className="text-accent text-xs font-mono uppercase tracking-widest mb-4">
+    Direct Contact
+  </div>
+  <ul className="space-y-4 text-xs text-muted font-light">
+    <li className="flex items-start gap-3">
+      <MapPin className="w-4 h-4 text-accent flex-shrink-0 mt-0.5" />
+      <a 
+        href="https://www.google.com/maps/search/?api=1&query=NH+Dharmashala,+Kannur,+Kerala+670567,+India"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="hover:text-accent transition-colors"
+      >
+        NH Dharmashala, Kannur, Kerala 670567, India
+      </a>
+    </li>
+    <li className="flex items-center gap-3">
+      <Phone className="w-4 h-4 text-accent flex-shrink-0" />
+      <span>
+        <a href="tel:+919447033669" className="hover:text-accent transition-colors">
+          +91 9447 033 669
+        </a>
+        {" / "}
+        <a href="tel:+919495335569" className="hover:text-accent transition-colors">
+          +91 9495 33 55 69
+        </a>
+      </span>
+    </li>
+    <li className="flex items-center gap-3">
+      <Mail className="w-4 h-4 text-accent flex-shrink-0" />
+      <a 
+        href="mailto:astoriakannur@gmail.com"
+        className="hover:text-accent transition-colors"
+      >
+        astoriakannur@gmail.com
+      </a>
+    </li>
+  </ul>
+</div>
+
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-muted/60">
+          <div>
+            &copy; 2026 Astoria Convention Centre. All rights reserved.
+          </div>
+
+          <button
+            onClick={scrollToTop}
+            className="flex items-center gap-2 text-accent hover:text-white transition-colors"
+          >
+            <span>Back To Top</span>
+            <ArrowUp className="w-4 h-4" />
+          </button>
+        </div>
+      </div>
+    </footer>
+  );
+}
