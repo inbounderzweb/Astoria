@@ -3,7 +3,7 @@ import "./globals.css";
 import "./theme-light.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://astoriaconventioncentre.vercel.app"),
+  metadataBase: new URL("https://astoriaconventioncentre.com"),
   title: "Astoria Convention Centre | Luxury Convention Destination in Kannur",
   description: "Experience world-class luxury at Astoria Convention Centre in Kannur. Designed for grand weddings, corporate conventions, private celebrations, and cultural events.",
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Astoria Convention Centre | Where Architecture Meets Celebration",
     description: "A luxury convention destination in Kannur for weddings, events and unforgettable moments.",
-    url: "https://astoriaconventioncentre.vercel.app",
+    url: "https://astoriaconventioncentre.com",
     siteName: "Astoria Convention Centre",
     locale: "en_US",
     type: "website",
