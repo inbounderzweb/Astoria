@@ -85,7 +85,8 @@ export default function Footer() {
         rel="noopener noreferrer"
         className="hover:text-accent transition-colors"
       >
-        NH Dharmashala, Kannur, Kerala 670567, India
+        3km from National Highway 
+        Vellikkeel, Morazha post, Kannur, Keralam 670331
       </a>
     </li>
     <li className="flex items-center gap-3">

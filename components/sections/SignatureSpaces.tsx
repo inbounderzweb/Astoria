@@ -29,7 +29,7 @@ export default function SignatureSpaces() {
       area: "25,000 Sq. Ft.",
       features: ["Pillar-less High Ceiling Architecture", "Advanced Acoustic Engineering", "Dedicated Bridal Suite Access", "VIP Lounge & Green Rooms"],
       tag: "Grand Scale",
-      image: "/images/signature spaces1.jpg",
+      image: "/images/signature spaces9.jpeg",
     },
     {
       id: "mini-auditorium",
@@ -47,7 +47,7 @@ export default function SignatureSpaces() {
       name: "Dining Hall",
       subtitle: "Elegant dining designed for comfort.",
       description: "Spacious, climate-controlled luxury banqueting hall engineered for smooth culinary service, accommodating concurrent buffet setups and formal seated dinners.",
-      capacity: "1,500 Guests",
+      capacity: "400 Guests",
       area: "18,000 Sq. Ft.",
       features: ["Dual Buffet Service Lanes", "Commercial Master Kitchen Access", "Ambient Chandeliers & Mood Lighting", "Dedicated Beverage Bars"],
       tag: "Culinary",

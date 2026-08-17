@@ -48,8 +48,8 @@ export default function ExperienceAstoria() {
               </div>
 
               <div>
-                <div className="font-serif text-3xl sm:text-4xl text-accent font-light">Kannur</div>
-                <div className="text-xs text-muted font-mono tracking-wider uppercase mt-1">Prime Location</div>
+                <div className="font-serif text-3xl sm:text-4xl text-accent font-light">VELLIKKEEL</div>
+                <div className="text-xs text-muted font-mono tracking-wider uppercase mt-1">Location</div>
               </div>
             </div>
           </motion.div>
