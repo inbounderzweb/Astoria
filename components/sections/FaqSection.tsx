@@ -10,7 +10,7 @@ export default function FaqSection() {
   const faqs = [
     {
       question: "What is the total guest capacity of Astoria Convention Centre?",
-      answer: "Astoria accommodates up to 3,000 guests in the Grand Auditorium. Combined with our Dining Hall (1,500 guests), Mini Auditorium (500 guests), and Open Roof Terrace (800 guests), we can seamlessly host multi-thousand guest celebrations.",
+      answer: "Astoria accommodates up to 850 guests in the Grand Auditorium. Combined with our Dining Hall (350 guests), Mini Auditorium (200 guests), and Open Roof Terrace (200 guests), we can seamlessly host multi-thousand guest celebrations.",
     },
     {
       question: "How do I schedule a venue walkthrough or booking visit?",

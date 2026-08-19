@@ -18,7 +18,7 @@ export default function EventsSection({ onBookClick }: EventsSectionProps) {
       description: "From lavish sangeet galas to grand wedding receptions, Astoria provides a regal canvas with pillar-less architecture, opulent chandeliers, and dedicated bridal suites.",
       tag: "Weddings",
       image: "https://images.unsplash.com/photo-1542042161784-26ab9e041e89?auto=format&fit=crop&q=80&w=1200",
-      highlights: ["3,000+ Banquet Capacity", "Private Royal Bridal Suite", "Master Culinary Banqueting", "Custom Floral & Stage Decor"],
+      highlights: ["2,000+ Banquet Capacity", "Private Royal Bridal Suite", "Master Culinary Banqueting", "Custom Floral & Stage Decor"],
     },
     {
       title: "Corporate Events",

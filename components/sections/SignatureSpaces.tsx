@@ -25,7 +25,7 @@ export default function SignatureSpaces() {
       name: "Grand Auditorium",
       subtitle: "For weddings, conventions and large gatherings.",
       description: "Our crown jewel hall features soaring column-free architecture, state-of-the-art acoustic design, and royal gold accents, seating up to 3,000 guests in unmatched elegance.",
-      capacity: "3,000 Guests",
+      capacity: "850 Guests",
       area: "25,000 Sq. Ft.",
       features: ["Pillar-less High Ceiling Architecture", "Advanced Acoustic Engineering", "Dedicated Bridal Suite Access", "VIP Lounge & Green Rooms"],
       tag: "Grand Scale",
@@ -36,11 +36,11 @@ export default function SignatureSpaces() {
       name: "Mini Auditorium",
       subtitle: "Perfect for seminars, meetings and presentations.",
       description: "Intimate yet sophisticated space tailored for corporate summits, keynote seminars, engagement ceremonies, and executive conferences with full AV support.",
-      capacity: "500 Guests",
+      capacity: "200 Guests",
       area: "6,500 Sq. Ft.",
       features: ["Integrated 4K Projection System", "High-Definition Surround Audio", "Customizable Stage Rigging", "Climate Controlled Comfort"],
       tag: "Executive",
-      image: "/images/signature spaces2.jpg",
+      image: "/images/signature spaces10.jpeg",
     },
     {
       id: "dining-hall",
@@ -51,7 +51,7 @@ export default function SignatureSpaces() {
       area: "18,000 Sq. Ft.",
       features: ["Dual Buffet Service Lanes", "Commercial Master Kitchen Access", "Ambient Chandeliers & Mood Lighting", "Dedicated Beverage Bars"],
       tag: "Culinary",
-      image: "/images/signature spaces4.jpg",
+      image: "/images/signature spaces11.png",
     },
     {
       id: "grand-reception-lobby",
@@ -74,11 +74,11 @@ export default function SignatureSpaces() {
       name: "Amphitheatre",
       subtitle: "A natural stage for performances and cultural events.",
       description: "Tiered open-air seating framed by serene landscape design, offering an authentic amphitheatre atmosphere for live musical performances and traditional art forms.",
-      capacity: "1,000 Guests",
+      capacity: "200 Guests",
       area: "12,000 Sq. Ft.",
       features: ["Acoustic Terraced Seating", "Central Raised Performance Deck", "Landscape Mood Lighting", "Integrated Backstage Passages"],
       tag: "Cultural",
-      image: "/images/signature spaces5.jpg",
+      image: "/images/signature spaces13.png",
     },
     {
       id: "childrens-park",
@@ -90,6 +90,17 @@ export default function SignatureSpaces() {
       features: ["Soft Safety Turf Ground", "Modern Play Sculptures", "Surrounding Parent Seating", "Continuous Staff Supervision"],
       tag: "Family",
       image: "/images/signature spaces3.jpg",
+    },
+    {
+      id: "rooftop-party-area",
+      name: "Roof top party area",
+      subtitle: "An open-sky escape for vibrant celebrations under the stars.",
+      description: "An elevated open-air rooftop venue offering panoramic views and a breezy ambiance, perfect for cocktail nights, themed parties, and intimate celebrations.",
+      capacity: "200 Guests",
+      area: "5,000 Sq. Ft.",
+      features: ["Panoramic Skyline Views", "Open-Air Lounge Seating", "Ambient String Lighting", "Private Bar Setup"],
+      tag: "Rooftop",
+      image: "/images/signature spaces14.jpeg",
     },
   ];
 
@@ -123,7 +134,11 @@ export default function SignatureSpaces() {
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: index * 0.1 }}
               onClick={() => setSelectedSpace(space)}
-              className="glass-panel rounded-3xl overflow-hidden border border-white/10 hover:border-accent/50 transition-all duration-500 group cursor-pointer flex flex-col justify-between"
+              className={`glass-panel rounded-3xl overflow-hidden border border-white/10 hover:border-accent/50 transition-all duration-500 group cursor-pointer flex flex-col justify-between${
+                index === spaces.length - 1
+                  ? " md:col-span-2 md:justify-self-center md:w-full md:max-w-[calc(50%-1rem)] lg:col-span-1 lg:col-start-2 lg:max-w-none"
+                  : ""
+              }`}
             >
               {/* Card Image Banner */}
               <div className="relative h-64 w-full overflow-hidden">
