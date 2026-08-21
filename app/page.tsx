@@ -4,6 +4,7 @@ import React, { useState, useEffect, useCallback } from "react";
 import Lenis from "lenis";
 
 // Components
+import LaunchScreen from "@/components/launch/LaunchScreen";
 import LuxuryPreloader from "@/components/preloader/LuxuryPreloader";
 import Navbar from "@/components/layout/Navbar";
 import ScrollyCanvas from "@/components/canvas/ScrollyCanvas";
@@ -26,6 +27,15 @@ export default function Home() {
   const [preloadProgress, setPreloadProgress] = useState(0);
   const [isPreloadComplete, setIsPreloadComplete] = useState(false);
   const [isBookingOpen, setIsBookingOpen] = useState(false);
+  const [showLaunchScreen, setShowLaunchScreen] = useState(true);
+
+  // Lock scroll while the launch screen is shown
+  useEffect(() => {
+    document.body.style.overflow = showLaunchScreen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [showLaunchScreen]);
 
   // Initialize Lenis Smooth Scroll
   useEffect(() => {
@@ -71,6 +81,10 @@ export default function Home() {
     <main className="relative bg-[#090909] text-white min-h-screen">
       {/* TEMPORARY — light/dark toggle for the client review */}
       {/* <ThemeTestToggle /> */}
+      {/* Launch Screen — 10s countdown or Start button gates entry to the site */}
+      {showLaunchScreen && (
+        <LaunchScreen onEnter={() => setShowLaunchScreen(false)} />
+      )}
       {/* Luxury Preloader Screen */}
       <LuxuryPreloader
         progress={preloadProgress}
