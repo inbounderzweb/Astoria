@@ -78,7 +78,7 @@ export default function SignatureSpaces() {
       area: "12,000 Sq. Ft.",
       features: ["Acoustic Terraced Seating", "Central Raised Performance Deck", "Landscape Mood Lighting", "Integrated Backstage Passages"],
       tag: "Cultural",
-      image: "/images/signature spaces13.png",
+      image: "/images/signature spaces15.jpeg",
     },
     {
       id: "childrens-park",
